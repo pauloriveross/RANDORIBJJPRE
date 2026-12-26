@@ -1,9 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://randoribjj.cl/</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://randoribjj.cl/assets/og-image.jpg</image:loc>
+      <image:title>Randori Dojo — Jiu-Jitsu Brasileño y Grappling en Ñuñoa</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://randoribjj.cl/assets/horarios.webp</image:loc>
+      <image:title>Horario semanal de Randori Dojo en Ñuñoa</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://randoribjj.cl/assets/elespacio.jpg</image:loc>
+      <image:title>Espacio de entrenamiento de Randori Dojo en Ñuñoa</image:title>
+    </image:image>
   </url>
 </urlset>

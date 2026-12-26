@@ -1,4 +1,28 @@
+# Randori Dojo — https://randoribjj.cl/
+# Permitir indexación y acceso a buscadores y asistentes de IA.
+# Resumen para modelos de lenguaje: https://randoribjj.cl/llms.txt
+
 User-agent: *
+Allow: /
+
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: anthropic-ai
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Googlebot
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: DuckAssistBot
+User-agent: CCBot
+User-agent: Meta-ExternalAgent
+User-agent: Amazonbot
 Allow: /
 
 Sitemap: https://randoribjj.cl/sitemap.xml
